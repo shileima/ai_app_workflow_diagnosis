@@ -1,0 +1,5 @@
+{
+  "description": "A high-fidelity macOS Tahoe style system diagnosis overlay with real-time dynamic timeline data.",
+  "requestFramePermissions": [],
+  "name": "App"
+}
